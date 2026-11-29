@@ -16,7 +16,7 @@ Following table contains corresponding mmseg configuration files. A tutorial on 
 
 | Model Name | Link |
 |------------|------|
-| Swin Transformer    | [Link](https://drive.google.com/drive/folders/149fCOcNVqmKJ4VBXc4MG64Bxo86Vf1Im?usp=drive_link) |
+| Swin Transformer    | [Link](https://github.com/alperbahcekapili/METU-CCTGS/blob/main/configs/swin-transformer-config.py) |
 
 
 
