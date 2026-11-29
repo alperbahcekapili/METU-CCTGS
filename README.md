@@ -10,7 +10,7 @@ This repository contains following:
 
 
 
-**Pretrained weights**
+**Training Configuration**
 
 Following table contains corresponding mmseg configuration files. A tutorial on using these configuration files is given on the root folder of this repository. Swin Transformer is utilized as example.
 
