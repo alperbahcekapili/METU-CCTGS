@@ -12,7 +12,7 @@ This repository contains following:
 
 **Pretrained weights**
 
-Following table contains both the checkpoint links and corresponding mmseg configuration files. A tutorial on using these configuration files is given on the root folder of this repository. Swin Transformer is utilized as example.
+Following table contains corresponding mmseg configuration files. A tutorial on using these configuration files is given on the root folder of this repository. Swin Transformer is utilized as example.
 
 | Model Name | Link |
 |------------|------|
