@@ -4,8 +4,8 @@ We welcome you all to official repository of the paper [Colorectal cancer tumor 
 
 
 This repository contains following:
-* Links to pretrained weights
-* A tutorial on how to use these weights
+* Links to model configurations
+* A tutorial on how to use these
 * Short util scripts which may help processing the dataset
 
 
